@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://omlalala.github.io/sitemap-index.xml
